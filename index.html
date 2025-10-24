@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="King 's Restaurant- a very big and new restaurant near the himalayas">
+    <title>King 's Restau</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1>King's Restau</h1>
+                    <span>Indian Cuisine</span>
+                </div>
+                <ul class="navLinks">
+                    <li><a href="#Home">Home</a></li>
+                    <li><a href="#Menu">Menu</a></li>
+                    <li><a href="#About">About</a></li>
+                    <li><a href="#Contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+
+    </header>
+
+    <main>
+        <section id="Home" class="hero">
+            <div class="hero-content">
+                <h2>Welcome to the King 's Restaurant </h2>
+                <p>Experience the best indian cuisine in your town</p>
+                <div class="hero-button">
+                    <a href="#Menu" class="btn btn-primary">View Menu</a>
+                    <a href="#Contact" class="btn btn-secondary">Make Reservations</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="Menu" class="menu">
+            <div class="container">
+                <h2 class="section-title">Our Menu</h2>
+                <p class="section-subtitle">Discover our carefuly crafted dishes.</p>
+                <div class="menu-categories">
+                    <div class="category">
+                        <h3>Appetizers</h3>
+                        <div class="menu-items">
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>challa payaz</h4>
+                                    <p>a onion is cut and spray some chat masala on it.</p>
+                                </div>
+                                <span class="price">$10</span>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>hari-chatni</h4>
+                                    <p>a spicy chatni made up of green-chilli.</p>
+                                </div>
+                                <span class="price">$5</span>
+                            </div>
+                            <div class="menu-item">
+                                <div class="menu-item-info">
+                                    <h4>lal-chatni</h4>
+                                    <p>a spicy chatni made up of red-chilli.</p>
+                                </div>
+                                <span class="price">$5</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="About" class="about">
+            <div class="container">
+                <h2 class="section-title"> About King 's Restaurant</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3>Our Story</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Error consequatur doloribus totam vitae quae! Odit aliquam iure labore alias adipisci? Aspernatur quidem asperiores accusantium! Reiciendis repellat mollitia officiis molestiae. Distinctio!</p>
+                        <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Veniam, nesciunt? Corrupti aliquid consequatur corporis mollitia numquam odit facere quasi labore.</p>
+                    </div>
+                    <div class="about-image">
+                        <img src="image.webp" alt="RestaurantImage">
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+        <section id="Contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Contact Us</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Get in Touch</h3>
+                        <div class="contact-item">
+                            <strong>Address:</strong>
+                            <p>123 Alomora</p>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Email:</strong>
+                            <p>Kingrestau@gmail.com</p>
+                        </div>
+                        <div class="contact-item">
+                            <strong>Phone:</strong>
+                            <p>+91 1234567890</p>
+                        </div>
+                    </div>
+                    <div class="contact-form">
+                        <h3>Make a reservations</h3>
+                        <form action="">
+                            <div class="form-group">
+                                <label for="name">Full Name</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="text" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone</label>
+                                <input type="text" id="phone" name="phone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="date">Reservation Date</label>
+                                <input type="date" id="date" name="date" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="time">Time</label>
+                                <input type="time" id="time" name="time" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="guest">Number of Guests</label>
+                                <select name="guest" id="guest">
+                                    <option value="">Select Guests</option>
+                                    <option value="1">1</option>
+                                    <option value="2">2</option>
+                                    <option value="3">3</option>
+                                    <option value="4">4</option>
+                                    <option value="5+">5+</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Special Message</label>
+                                <textarea name="message" id="message" rows="4" placeholder="any special message for the restaurant"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Submit Reservation</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>King's restau</h3>
+                    <p>Authentic Indian cuisine in the heart of the city. Experience the best taste of India with every bite.</p>
+                </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#Home">Home</a></li>
+                    <li><a href="#Menu">Menu</a></li>
+                    <li><a href="#About">About</a></li>
+                    <li><a href="#Contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Opening Hours</h4>
+                <p>24 X 7</p>
+            </div>
+
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link">Facebook</a>
+                    <a href="#" class="social-link">Instagram</a>
+                    <a href="#" class="social-link">Youtube</a>
+                </div>
+            </div>
+            </div>
+             </div>
+            <div class="footer-buttom">
+                <p>&copy; 2025 King's Restau. All rights reserved.</p>
+            </div>
+        
+    </footer>
+
+
+</body>
+</html>
